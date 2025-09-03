@@ -1,0 +1,70 @@
+{
+    "health_data": {
+        "symptoms": [
+            {
+                "id": 1,
+                "condition": "Common Cold",
+                "symptoms": [
+                    "Runny nose",
+                    "Sneezing",
+                    "Sore throat",
+                    "Mild fever"
+                ]
+            },
+            {
+                "id": 2,
+                "condition": "Diabetes (Type 2)",
+                "symptoms": [
+                    "Excessive thirst",
+                    "Frequent urination",
+                    "Unexplained weight loss",
+                    "Fatigue"
+                ]
+            },
+            {
+                "id": 3,
+                "condition": "Migraine",
+                "symptoms": [
+                    "Severe headache",
+                    "Nausea",
+                    "Sensitivity to light",
+                    "Visual disturbances"
+                ]
+            }
+        ],
+        "tips": [
+            {
+                "id": 1,
+                "category": "Nutrition",
+                "tip": "Drink at least 8 glasses of water daily to stay hydrated."
+            },
+            {
+                "id": 2,
+                "category": "Fitness",
+                "tip": "Aim for at least 30 minutes of moderate physical activity 5 days a week."
+            },
+            {
+                "id": 3,
+                "category": "Mental Health",
+                "tip": "Practice mindfulness or meditation for 10 minutes each day."
+            }
+        ],
+        "faq": [
+            {
+                "id": 1,
+                "question": "How many hours of sleep should adults get?",
+                "answer": "Most adults need 7-9 hours of quality sleep per night."
+            },
+            {
+                "id": 2,
+                "question": "What is the best way to prevent the flu?",
+                "answer": "Getting an annual flu vaccine and practicing good hand hygiene are the best preventive measures."
+            },
+            {
+                "id": 3,
+                "question": "Is it okay to exercise when feeling sick?",
+                "answer": "Light activity may be fine for mild colds, but avoid exercise if you have a fever, chest congestion, or flu symptoms."
+            }
+        ]
+    }
+}
